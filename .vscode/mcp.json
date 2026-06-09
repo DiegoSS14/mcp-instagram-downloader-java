@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "instagram-downloader": {
+      "type": "stdio",
+      "command": "java",
+      "args": [
+        "-jar",
+        "${workspaceFolder}/target/instagram-downloader-mcp-1.0.0.jar"
+      ]
+    }
+  }
+}
