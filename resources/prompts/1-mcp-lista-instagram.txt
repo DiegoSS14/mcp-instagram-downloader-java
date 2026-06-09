@@ -1,0 +1,5 @@
+Crie um MCP para baixar vídeos do Instagram, o MCP deve ser capaz de baixar vídeos de perfis públicos do Instagram, utilizando a URL do vídeo ou do perfil. O MCP tem que ser público, sem autenticação. e deve ser fácil de usar.
+
+Quero que ele baixe o vídeo e salve na pasta resources/videos/{nome do perfil}. Além disso quero que ao baixar o vídeo, crie dentro a pasta resources/videos/{nome do perfil} um arquivo de CSV com o nome "lista.csv" e dentro dele a lista com os dados do vídeo (Número de visualizações, likes e comentários). Os dados devem estar corretamente formatados no padrão do CSV.
+
+O MCP deve ser desenvolvido utilizando Java e deve utilizando uma arquitetura de software limpa, seguindo os princípios SOLID. O código deve ser bem estruturado, modularizado e fácil de entender. Além disso, o MCP deve ser testado com casos de teste para garantir que ele funcione corretamente.
